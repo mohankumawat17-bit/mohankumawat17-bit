@@ -48,3 +48,48 @@ I am currently focused on building business analytics solutions across Sales, HR
 
 ---
 
+## 🛠️ Languages & Tools
+
+<p align="left">
+<img src="https://skillicons.dev/icons?i=python,mysql,git,github,vscode" />
+</p>
+
+<p align="left">
+<img src="https://go-skill-icons.vercel.app/api/icons?i=powerbi,excel" />
+</p>
+
+## 📊 Analytics Capabilities
+
+- 📈 Sales Analytics
+- 👥 HR Analytics
+- ⚙️ Operations Analytics
+- 🚚 Supply Chain Analytics
+- 📊 Business Intelligence
+- 📉 KPI Reporting
+- 📋 Dashboard Development
+- 🧹 Data Cleaning
+- 🔍 Exploratory Data Analysis (EDA)
+- 🤖 Machine Learning (Basics)
+
+## 🚀 Featured Projects
+
+| Project | Description |
+|---------|-------------|
+| ☕ **Coffee Sales & Product Performance Analysis** | Product optimization and revenue analysis using Python and Streamlit. |
+| 🚚 **APL Logistics Risk Prediction** | Machine learning model for predicting late delivery risk using Python and XGBoost. |
+| 👥 **HR Compensation Analytics Dashboard** | HR analytics dashboard built using SQL and Power BI. |
+| 🛒 **E-commerce Sales Performance Dashboard** | Interactive Excel dashboard for monitoring sales performance and KPIs. |
+
+## 🌱 Currently Learning
+
+- Advanced SQL
+- Advanced Power BI
+- Statistics for Data Analytics
+- Business Analytics
+- Predictive Analytics
+
+## 🌐 Connect With Me
+
+- 💼 LinkedIn: https://www.linkedin.com/in/mohan-kumawat-270125aa
+- 📧 Email: mohankumawat17@gmail.com
+- 🐙 GitHub: https://github.com/mohankumawat17-bit
