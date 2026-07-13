@@ -14,6 +14,8 @@ Transforming Data into Business Decisions
 
 I am a Data Analyst with experience in business reporting, operations, and data visualization. I enjoy solving real-world business problems by transforming raw data into meaningful insights using Excel, SQL, Power BI, and Python.
 
+I enjoy working with real-world business datasets and transforming complex data into clear, actionable insights through analytics and visualization.
+
 I am currently focused on building business analytics solutions across Sales, HR, Operations, and Supply Chain domains while continuously improving my analytical and business decision-making skills.
 
 ---
@@ -51,25 +53,36 @@ I am currently focused on building business analytics solutions across Sales, HR
 ## 🛠️ Languages & Tools
 
 <p align="left">
-<img src="https://skillicons.dev/icons?i=python,mysql,git,github,vscode" />
-</p>
-
-<p align="left">
-<img src="https://go-skill-icons.vercel.app/api/icons?i=powerbi,excel" />
+  <img src="https://img.shields.io/badge/Excel-217346?style=for-the-badge&logo=microsoft-excel&logoColor=white" />
+  <img src="https://img.shields.io/badge/SQL-4479A1?style=for-the-badge&logo=mysql&logoColor=white" />
+  <img src="https://img.shields.io/badge/Power%20BI-F2C811?style=for-the-badge&logo=powerbi&logoColor=black" />
+  <img src="https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white" />
+  <img src="https://img.shields.io/badge/Pandas-150458?style=for-the-badge&logo=pandas&logoColor=white" />
+  <img src="https://img.shields.io/badge/NumPy-013243?style=for-the-badge&logo=numpy&logoColor=white" />
+  <img src="https://img.shields.io/badge/Matplotlib-11557C?style=for-the-badge" />
+  <img src="https://img.shields.io/badge/Seaborn-4C72B0?style=for-the-badge" />
+  <img src="https://img.shields.io/badge/Plotly-3F4F75?style=for-the-badge&logo=plotly&logoColor=white" />
+  <img src="https://img.shields.io/badge/Git-F05032?style=for-the-badge&logo=git&logoColor=white" />
+  <img src="https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white" />
 </p>
 
 ## 📊 Analytics Capabilities
 
-- 📈 Sales Analytics
-- 👥 HR Analytics
-- ⚙️ Operations Analytics
-- 🚚 Supply Chain Analytics
-- 📊 Business Intelligence
-- 📉 KPI Reporting
-- 📋 Dashboard Development
-- 🧹 Data Cleaning
-- 🔍 Exploratory Data Analysis (EDA)
-- 🤖 Machine Learning (Basics)
+### Business Analytics
+- Sales Analytics
+- HR Analytics
+- Operations Analytics
+- Supply Chain Analytics
+
+### Data Analytics
+- Data Cleaning
+- Exploratory Data Analysis (EDA)
+- KPI Reporting
+- Dashboard Development
+
+### Machine Learning
+- Predictive Analytics
+- Classification Models
 
 ## 🚀 Featured Projects
 
@@ -96,4 +109,8 @@ I am currently focused on building business analytics solutions across Sales, HR
 
 ## 💡 Personal Motto
 
-> **Turning Data into Business Decisions.**
+---
+
+⭐ **"Turning Data into Business Decisions."**
+
+Thanks for visiting my GitHub profile! Feel free to explore my projects and connect with me.
