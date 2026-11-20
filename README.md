@@ -103,7 +103,7 @@ I am currently focused on building business analytics solutions across Sales, HR
 
 ## 🌐 Connect With Me
 
-- 💼 LinkedIn: https://www.linkedin.com/in/mohan-kumawat-270125aa
+- 💼 LinkedIn: https://www.linkedin.com/in/mohan-kumawat-dataanalyst/
 - 📧 Email: mohankumawat17@gmail.com
 - 🐙 GitHub: https://github.com/mohankumawat17-bit
 
